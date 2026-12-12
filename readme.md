@@ -1,5 +1,10 @@
 # Edusync Student App
 
+[![Android CI](https://github.com/saad-aboulhoda/edusync-student-android-app/actions/workflows/ci.yml/badge.svg)](https://github.com/saad-aboulhoda/edusync-student-android-app/actions/workflows/ci.yml)
+![Kotlin](https://img.shields.io/badge/Kotlin-MVVM-7F52FF)
+
+> Built during my internship at ECIG (Rabat, 2024), as part of the EduSync school platform: a shared REST API, an admin web portal and two native Android apps (students and teachers).
+
 The **Edusync Student App** is an Android application that provides students with an organized platform to access their courses, assignments, grades, and more. It helps students stay on top of their academic responsibilities efficiently.
 
 ## Features
@@ -11,7 +16,7 @@ The **Edusync Student App** is an Android application that provides students wit
 
 ## Technologies Used
 
-- **Language**: Java/Kotlin
+- **Language**: Kotlin
 - **Architecture**: MVVM (Model-View-ViewModel)
 - **UI**: Material Design components
 - **Backend**: REST API
@@ -20,7 +25,7 @@ The **Edusync Student App** is an Android application that provides students wit
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/n1akai/edusync-student-android-app.git
+   git clone https://github.com/saad-aboulhoda/edusync-student-android-app.git
 2. Open the project in Android Studio.
 3. Build and run on an Android emulator or physical device.
 
